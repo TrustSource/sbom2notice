@@ -8,6 +8,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## 1.4.1 - 2026-12-31
+
+### Security
+* bump `next` and `eslint-config-next` to 15.5.29, `zod` to 4.6.6, `i18next` to 26.3.4 and `semver` to 7.8.6
+* bump `vite` to 8.1.7, `happy-dom` to 21.0.4 and `ts-node-client` to 3.4.22
+* raise `pnpm.overrides` to patched versions (axios, hono, @hono/node-server, body-parser, ws, js-yaml, cross-spawn, follow-redirects, minimatch, postcss-selector-parser, semver, zod)
+
+
 ## 1.4.0 - 2026-10-20
 
 ### Changed
